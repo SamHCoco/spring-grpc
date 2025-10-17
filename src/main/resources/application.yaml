@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: springgrpc
+  output:
+    ansi:
+      enabled: ALWAYS
+
+
+server:
+  port: 9000
