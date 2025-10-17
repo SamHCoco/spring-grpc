@@ -24,7 +24,7 @@ message EmployeeEmploymentLengthAndSalary {
   int32 id = 1;
   string first_name = 2;
   string last_name = 3;
-  string years_employed = 4;
+  double years_employed = 4;
   double salary = 5;
 }
 
